@@ -1,0 +1,24 @@
+[
+    {
+        "guid": "9bab105e-9af0-4e25-a87d-876713b60962",
+        "name": "JellyEmu (Mixed Content fix test build)",
+        "description": "Test build of JellyEmu with the Mixed Content fix for HTTPS reverse proxies.",
+        "overview": "Unofficial test build — use only to validate the fix, then switch back to the official catalogue.",
+        "owner": "raccommode",
+        "category": "General",
+        "imageUrl": "https://cdn.jsdelivr.net/gh/Jellyfin-PG/JellyEmu@main/assets/jellyemu.png",
+        "versions": [
+            {
+                "version": "0.0.2.0",
+                "changelog": "Fix Mixed Content block when Jellyfin is behind a TLS-terminating reverse proxy. Builds rom and save URLs relatively so they inherit the page's scheme.",
+                "targetAbi": "10.11.0.0",
+                "sourceUrl": "https://github.com/raccommode/JellyEmu/releases/download/v0.0.2/JellyEmu_0.0.2.zip",
+                "checksum": "bc051fd345eb6f58f7c5c6f5fb88ba3a",
+                "timestamp": "2026-04-21T13:19:00Z",
+                "dependencies": [
+                    "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
+                ]
+            }
+        ]
+    }
+]
